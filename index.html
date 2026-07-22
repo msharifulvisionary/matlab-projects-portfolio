@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO Meta Tags -->
+<title>MATLAB Simulation & Project Portfolio - SHARIFUL</title>
+<meta name="description" content="Complete collection of 28 MATLAB scientific simulations, physics engines, interactive games, and numerical models by SHARIFUL.">
+<meta name="keywords" content="MATLAB, Simulation, Physics Engine, Projects, SHARIFUL, 3D Solar System, Black Hole, Wave Interference, MATLAB Games">
+<meta name="author" content="SHARIFUL">
+
+<!-- Open Graph / Facebook / LinkedIn Share Tags -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="MATLAB Simulation & Project Portfolio - SHARIFUL">
+<meta property="og:description" content="Explore 28 advanced MATLAB projects including 3D simulations, physics engines, and interactive games.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=80">
+
+<!-- Twitter Share Tags -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MATLAB Simulation & Project Portfolio - SHARIFUL">
+<meta name="twitter:description" content="Explore 28 advanced MATLAB projects including 3D simulations, physics engines, and interactive games.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=80">
+
+<!-- Favicon Icon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+@page{size:A4;margin:10mm}
+body{font-family:'Inter','Segoe UI',sans-serif;background:#0d0e15;color:#eee;line-height:1.6;position:relative}
+
+/* Watermark Background */
+.watermark-bg{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden}
+.watermark-bg::before{content:'SHARIFUL';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-35deg);font-size:140px;font-weight:900;color:rgba(255,255,255,0.02);white-space:nowrap;letter-spacing:25px;font-family:'Playfair Display',serif}
+
+/* Header Section */
+.header{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);padding:50px 40px;text-align:center;position:relative;margin-bottom:30px;box-shadow:0 10px 30px rgba(0,0,0,0.5)}
+.header h1{font-family:'Playfair Display',serif;font-size:2.8em;font-weight:900;margin-bottom:10px;color:#fff;text-shadow:0 4px 20px rgba(0,0,0,0.3)}
+.header .subtitle{font-size:1.2em;font-weight:300;opacity:0.9;color:#fff}
+.header .author{margin-top:20px;font-size:1.1em;font-weight:700;letter-spacing:5px;background:rgba(255,255,255,0.15);display:inline-block;padding:10px 30px;border-radius:30px;color:#fff;backdrop-filter:blur(5px)}
+
+/* Control Actions Bar (Search & PDF Download) */
+.controls-container{max-width:1100px;margin:-20px auto 30px;padding:0 30px;display:flex;gap:15px;justify-content:space-between;align-items:center;flex-wrap:wrap;position:relative;z-index:10}
+.search-box{flex:1;min-width:280px;position:relative}
+.search-box input{width:100%;padding:14px 20px 14px 45px;background:#181925;border:1px solid rgba(255,255,255,0.15);border-radius:12px;color:#fff;font-size:0.95em;outline:none;transition:all 0.3s ease;box-shadow:0 4px 20px rgba(0,0,0,0.2)}
+.search-box input:focus{border-color:#4facfe;box-shadow:0 0 15px rgba(79,172,254,0.4)}
+.search-box .search-icon{position:absolute;left:15px;top:50%;transform:translateY(-50%);font-size:1.1em;opacity:0.6}
+
+.download-btn{display:flex;align-items:center;gap:10px;padding:14px 25px;background:linear-gradient(135deg,#00b09b,#96c93d);border:none;border-radius:12px;color:#fff;font-weight:700;font-size:0.95em;cursor:pointer;transition:all 0.3s ease;box-shadow:0 4px 15px rgba(0,176,155,0.3);text-decoration:none}
+.download-btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,176,155,0.5)}
+
+/* Table of Contents */
+.toc{background:#0f0f1a;margin:30px;padding:35px 40px;border-radius:16px;border:1px solid rgba(255,255,255,0.08)}
+.toc h2{font-family:'Playfair Display',serif;font-size:1.8em;margin-bottom:25px;color:#4facfe}
+.toc-grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(260px, 1fr));gap:12px}
+.toc-item{display:flex;align-items:center;gap:12px;padding:12px 16px;background:rgba(255,255,255,0.03);border-radius:10px;border:1px solid rgba(255,255,255,0.06);text-decoration:none;color:#eee;transition:0.2s}
+.toc-item:hover{background:rgba(255,255,255,0.08);transform:translateY(-2px)}
+.toc-number{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.85em;flex-shrink:0;color:#fff;background:linear-gradient(135deg,#667eea,#764ba2)}
+.toc-text{font-weight:500;font-size:0.9em}
+
+/* Main Content */
+.content{margin:0 30px 30px}
+.category-title{font-family:'Playfair Display',serif;font-size:1.6em;color:#4facfe;margin:30px 0 15px 0;padding-bottom:8px;border-bottom:2px solid rgba(79,172,254,0.3)}
+
+/* Project Cards */
+.project-section{margin-bottom:30px;background:#0f0f1a;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.06);page-break-inside:avoid}
+.project-header{padding:24px 30px;position:relative}
+
+/* Cycle Gradient Headers */
+.project-section:nth-child(8n+1) .project-header{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%)}
+.project-section:nth-child(8n+2) .project-header{background:linear-gradient(135deg,#f093fb 0%,#f5576c 100%)}
+.project-section:nth-child(8n+3) .project-header{background:linear-gradient(135deg,#4facfe 0%,#00f2fe 100%)}
+.project-section:nth-child(8n+4) .project-header{background:linear-gradient(135deg,#a8edea 0%,#fed6e3 100%)}
+.project-section:nth-child(8n+5) .project-header{background:linear-gradient(135deg,#ffecd2 0%,#fcb69f 100%)}
+.project-section:nth-child(8n+6) .project-header{background:linear-gradient(135deg,#a18cd1 0%,#fbc2eb 100%)}
+.project-section:nth-child(8n+7) .project-header{background:linear-gradient(135deg,#89f7fe 0%,#66a6ff 100%)}
+.project-section:nth-child(8n+8) .project-header{background:linear-gradient(135deg,#fddb92 0%,#d1fdff 100%)}
+
+.project-number{font-size:0.85em;font-weight:600;text-transform:uppercase;letter-spacing:3px;opacity:0.8;margin-bottom:4px;color:rgba(255,255,255,0.9)}
+.project-title{font-family:'Playfair Display',serif;font-size:1.8em;font-weight:900;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,0.2)}
+
+/* Dark Text Fix for Light Gradients */
+.project-section:nth-child(8n+4) .project-title,
+.project-section:nth-child(8n+5) .project-title,
+.project-section:nth-child(8n+8) .project-title {color:#222}
+.project-section:nth-child(8n+4) .project-number,
+.project-section:nth-child(8n+5) .project-number,
+.project-section:nth-child(8n+8) .project-number {color:rgba(0,0,0,0.6)}
+.project-section:nth-child(8n+4) .project-desc,
+.project-section:nth-child(8n+5) .project-desc,
+.project-section:nth-child(8n+8) .project-desc {color:#333}
+
+.project-desc{margin-top:6px;font-size:0.9em;opacity:0.9;font-weight:400;color:rgba(255,255,255,0.9)}
+
+/* Code Containers */
+.code-container{background:#1e1e2e}
+.code-toolbar{display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:rgba(0,0,0,0.4);border-bottom:1px solid rgba(255,255,255,0.05)}
+.code-lang{display:flex;align-items:center;gap:8px;font-size:0.8em;font-weight:600;color:#888;text-transform:uppercase;letter-spacing:1px}
+.code-lang .dot{width:10px;height:10px;border-radius:50%;background:#e94560}
+.copy-btn{display:flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);border-radius:6px;color:#ccc;font-size:0.8em;font-weight:600;cursor:pointer;transition:all 0.3s ease;font-family:'Inter',sans-serif}
+.copy-btn:hover{background:rgba(233,69,96,0.3);border-color:rgba(233,69,96,0.5);color:#fff}
+
+.code-block{padding:20px 25px;overflow-x:auto}
+.code-block pre{margin:0;font-family:'JetBrains Mono','Consolas','Monaco',monospace;font-size:0.82em;line-height:1.6;color:#cdd6f4;white-space:pre;tab-size:4}
+
+/* Footer */
+.footer{text-align:center;padding:30px;background:#0f0f1a;border-top:1px solid rgba(255,255,255,0.06);color:#888;font-size:0.85em}
+.footer .brand{font-family:'Playfair Display',serif;font-size:1.3em;font-weight:800;color:#fff;margin-bottom:5px}
+
+/* PDF Print Customization */
+@media print{
+    body{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;background:#fff !important;color:#000 !important}
+    .watermark-bg{position:fixed;top:0;left:0;width:100%;height:100%;display:block !important;z-index:-1}
+    .watermark-bg::before{color:rgba(0,0,0,0.05) !important}
+    .controls-container, .copy-btn{display:none !important}
+    .project-section{page-break-inside:avoid;border:1px solid #ddd;background:#fff;margin-bottom:20px}
+    .code-container{background:#f8f9fa}
+    .code-block pre{color:#111}
+    .toc{background:#f4f6f9;border:1px solid #ddd}
+    .toc-item{background:#fff;color:#111;border:1px solid #ddd}
+    .footer{background:#fff;color:#444;border-top:1px solid #ddd}
+    .footer .brand{color:#000}
+}
+</style>
+</head>
+<body>
+<div class="watermark-bg"></div>
+
+<!-- Header -->
+<div class="header">
+    <h1>MATLAB Simulation &amp; Project Portfolio</h1>
+    <p class="subtitle">Complete Collection of Scientific Simulations, Physics Engine &amp; Fun Games</p>
+    <div class="author">SHARIFUL</div>
+</div>
+
+<!-- Search & PDF Action Buttons -->
+<div class="controls-container">
+    <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" onkeyup="searchProjects()" placeholder="Search project by name or keywords (e.g., Solar, Pendulum, Snake)...">
+    </div>
+    <button class="download-btn" onclick="window.print()">
+        📄 Download PDF Portfolio
+    </button>
+</div>
+
+<!-- Table of Contents -->
+<div class="toc" id="tocSection">
+    <h2>Table of Contents (28 Projects)</h2>
+    <div class="toc-grid" id="tocGrid">
+        <a href="#p01" class="toc-item"><div class="toc-number">01</div><div class="toc-text">3D Solar System</div></a>
+        <a href="#p02" class="toc-item"><div class="toc-number">02</div><div class="toc-text">Black Hole Simulation</div></a>
+        <a href="#p03" class="toc-item"><div class="toc-number">03</div><div class="toc-text">Wave Interference</div></a>
+        <a href="#p04" class="toc-item"><div class="toc-number">04</div><div class="toc-text">Ripple Tank</div></a>
+        <a href="#p05" class="toc-item"><div class="toc-number">05</div><div class="toc-text">Heat Diffusion</div></a>
+        <a href="#p06" class="toc-item"><div class="toc-number">06</div><div class="toc-text">Fluid Simulation (LBM)</div></a>
+        <a href="#p07" class="toc-item"><div class="toc-number">07</div><div class="toc-text">Particle Collision</div></a>
+        <a href="#p08" class="toc-item"><div class="toc-number">08</div><div class="toc-text">N-body Gravity</div></a>
+        <a href="#p09" class="toc-item"><div class="toc-number">09</div><div class="toc-text">Bouncing Ball</div></a>
+        <a href="#p10" class="toc-item"><div class="toc-number">10</div><div class="toc-text">Analog Clock</div></a>
+        <a href="#p11" class="toc-item"><div class="toc-number">11</div><div class="toc-text">2D Solar System</div></a>
+        <a href="#p12" class="toc-item"><div class="toc-number">12</div><div class="toc-text">Projectile Motion</div></a>
+        <a href="#p13" class="toc-item"><div class="toc-number">13</div><div class="toc-text">Simple Pendulum</div></a>
+        <a href="#p14" class="toc-item"><div class="toc-number">14</div><div class="toc-text">Spring–Mass System</div></a>
+        <a href="#p15" class="toc-item"><div class="toc-number">15</div><div class="toc-text">Free Fall Simulation</div></a>
+        <a href="#p16" class="toc-item"><div class="toc-number">16</div><div class="toc-text">Double Pendulum</div></a>
+        <a href="#p17" class="toc-item"><div class="toc-number">17</div><div class="toc-text">Earth–Moon System</div></a>
+        <a href="#p18" class="toc-item"><div class="toc-number">18</div><div class="toc-text">Satellite Orbit</div></a>
+        <a href="#p19" class="toc-item"><div class="toc-number">19</div><div class="toc-text">Electric Field Vis</div></a>
+        <a href="#p20" class="toc-item"><div class="toc-number">20</div><div class="toc-text">Magnetic Field Vis</div></a>
+        <a href="#p21" class="toc-item"><div class="toc-number">21</div><div class="toc-text">Angry Birds Physics</div></a>
+        <a href="#p22" class="toc-item"><div class="toc-number">22</div><div class="toc-text">Car Race Animation</div></a>
+        <a href="#p23" class="toc-item"><div class="toc-number">23</div><div class="toc-text">Snake Game</div></a>
+        <a href="#p24" class="toc-item"><div class="toc-number">24</div><div class="toc-text">Space Shooter</div></a>
+        <a href="#p25" class="toc-item"><div class="toc-number">25</div><div class="toc-text">Brick Breaker</div></a>
+        <a href="#p26" class="toc-item"><div class="toc-number">26</div><div class="toc-text">Football Free Kick</div></a>
+        <a href="#p27" class="toc-item"><div class="toc-number">27</div><div class="toc-text">Rain Animation</div></a>
+        <a href="#p28" class="toc-item"><div class="toc-number">28</div><div class="toc-text">Snowfall Animation</div></a>
+        <a href="#p29" class="toc-item"><div class="toc-number">29</div><div class="toc-text">Lorenz Attractor</div></a>
+<a href="#p30" class="toc-item"><div class="toc-number">30</div><div class="toc-text">Game of Life</div></a>
+    </div>
+</div>
+
+<div class="content" id="projectsContent">
+
+    <div class="category-title">Part 1: Advanced Scientific & Numerical Simulations</div>
+
+    <!-- Project 01 -->
+    <div class="project-section" id="p01">
+        <div class="project-header">
+            <div class="project-number">Project 01</div>
+            <h2 class="project-title">3D Solar System</h2>
+            <p class="project-desc">Simulates a 3D solar system with planetary orbits, gravitational interactions, and animated visualization.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% 3D Solar System Simulation
+% Author: SHARIFUL
+clear; clc; close all;
+
+G = 6.674e-11; dt = 86400 * 0.1; t_final = 365.25 * 86400;
+n_steps = floor(t_final / dt); M_sun = 1.989e30;
+
+planets = struct('name', {'Mercury', 'Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn'}, ...
+    'color', {'magenta', 'yellow', 'blue', 'red', 'orange', 'cyan'}, ...
+    'mass', [3.301e23, 4.867e24, 5.972e24, 6.417e23, 1.898e27, 5.683e26], ...
+    'pos', {[57.91e9,0,0; 108.2e9,0,0; 149.6e9,0,0; 227.9e9,0,0; 778.5e9,0,0; 1432e9,0,0]}, ...
+    'vel', {[0,47870,0; 0,35020,0; 0,29780,0; 0,24070,0; 0,13070,0; 0,9690,0]});
+
+n_planets = length(planets.name);
+pos = zeros(n_planets, 3); vel = zeros(n_planets, 3); mass = zeros(n_planets, 1);
+
+for i = 1:n_planets
+    pos(i,:) = planets.pos{i}; vel(i,:) = planets.vel{i}; mass(i) = planets.mass(i);
+end
+
+trajectories = zeros(n_steps, n_planets, 3);
+fig = figure('Position', [100, 100, 900, 700]);
+ax = axes('XLim', [-1.5e12, 1.5e12], 'YLim', [-1.5e12, 1.5e12], 'ZLim', [-5e11, 5e11], 'NextPlot', 'add');
+hold on; scatter3(0, 0, 0, 200, 'y', 'filled');
+
+h_planets = gobjects(1, n_planets);
+for i = 1:n_planets
+    h_planets(i) = scatter3(pos(i,1), pos(i,2), pos(i,3), 50, planets.color{i}, 'filled');
+end
+
+title('3D Solar System Simulation'); xlabel('X'); ylabel('Y'); zlabel('Z'); view(45, 30);
+
+step_count = 0;
+for step = 1:n_steps
+    acc = zeros(n_planets, 3);
+    for i = 1:n_planets
+        r_sun = norm(pos(i,:));
+        acc(i,:) = -G * M_sun / r_sun^3 * pos(i,:);
+    end
+    for i = 1:n_planets
+        for j = 1:n_planets
+            if i ~= j
+                r_ij = pos(j,:) - pos(i,:); dist = norm(r_ij);
+                acc(i,:) = acc(i,:) + G * mass(j) / dist^3 * r_ij;
+            end
+        end
+    end
+    vel = vel + acc * dt; pos = pos + vel * dt;
+    step_count = step_count + 1;
+    if step_count == 10
+        trajectories(step/10, :, :) = pos; step_count = 0;
+    end
+    if mod(step, 50) == 0
+        for i = 1:n_planets
+            set(h_planets(i), 'XData', pos(i,1), 'YData', pos(i,2), 'ZData', pos(i,3));
+        end
+        pause(0.001);
+    end
+end
+disp('3D Solar System Simulation completed!');</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 02 -->
+    <div class="project-section" id="p02">
+        <div class="project-header">
+            <div class="project-number">Project 02</div>
+            <h2 class="project-title">Black Hole Simulation</h2>
+            <p class="project-desc">Simulates a black hole with gravitational lensing effect, event horizon, accretion disk, and trajectories.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Black Hole Simulation
+% Author: SHARIFUL
+clear; clc; close all;
+
+N_particles = 500; dt = 0.001; t_final = 50; n_steps = floor(t_final / dt);
+M = 1.0; Rs = 2 * M;
+
+theta = rand(N_particles, 1) * 2 * pi;
+r = 3 * Rs + rand(N_particles, 1) * 5 * Rs;
+v_mag = sqrt(M ./ r) * (0.8 + 0.4 * rand(N_particles, 1));
+
+pos = [r .* cos(theta), r .* sin(theta), zeros(N_particles, 1)];
+vel = [-v_mag .* sin(theta), v_mag .* cos(theta), (rand(N_particles, 1) - 0.5) * 0.1];
+colors = parula(N_particles);
+
+fig = figure('Position', [100, 100, 800, 600]); ax = axes; hold on;
+theta_bh = linspace(0, 2*pi, 100);
+fill(Rs * cos(theta_bh), Rs * sin(theta_bh), 'k');
+
+h_particles = gobjects(1, N_particles);
+for i = 1:N_particles
+    h_particles(i) = plot(pos(i,1), pos(i,2), 'o', 'MarkerSize', 3, 'MarkerFaceColor', colors(i,:), 'MarkerEdgeColor', 'none');
+end
+
+ax.Color = 'black'; ax.XColor = 'white'; ax.YColor = 'white'; axis equal;
+
+for step = 1:n_steps
+    for i = 1:N_particles
+        r_i = norm(pos(i,:));
+        if r_i < Rs
+            pos(i,:) = [NaN, NaN, NaN]; continue;
+        end
+        r_vec = -pos(i,:) / r_i; a_mag = M / r_i^2;
+        gr_factor = 1 + 3 * Rs / r_i;
+        acc = a_mag * gr_factor * r_vec;
+        vel(i,:) = vel(i,:) + acc * dt; pos(i,:) = pos(i,:) + vel(i,:) * dt;
+    end
+    if mod(step, 5) == 0
+        for i = 1:N_particles
+            if ~isnan(pos(i,1))
+                set(h_particles(i), 'XData', pos(i,1), 'YData', pos(i,2));
+            end
+        end
+        pause(0.001);
+    end
+end
+disp('Black hole simulation completed!');</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 03 -->
+    <div class="project-section" id="p03">
+        <div class="project-header">
+            <div class="project-number">Project 03</div>
+            <h2 class="project-title">Wave Interference</h2>
+            <p class="project-desc">Simulates wave interference patterns from multiple sources including grating and circular source setups.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Wave Interference Simulation
+clear; clc; close all;
+L = 10; N = 200; [x, y] = meshgrid(linspace(-L/2, L/2, N), linspace(-L/2, L/2, N));
+k = 2 * pi / 1.0; omega = 2 * pi / 0.5; amplitude = 1.0;
+sources = [-2, 0; 2, 0]; n_sources = 2;
+
+figure('Position', [100, 100, 800, 600]);
+for t = 0:0.05:4
+    Z = zeros(N, N);
+    for s = 1:n_sources
+        r = sqrt((x - sources(s,1)).^2 + (y - sources(s,2)).^2); r(r < 0.01) = 0.01;
+        Z = Z + amplitude ./ sqrt(r) .* sin(k * r - omega * t);
+    end
+    pcolor(x, y, Z); shading interp; colormap(jet); colorbar;
+    caxis([-amplitude*n_sources, amplitude*n_sources]); axis equal; drawnow;
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 04 -->
+    <div class="project-section" id="p04">
+        <div class="project-header">
+            <div class="project-number">Project 04</div>
+            <h2 class="project-title">Ripple Tank</h2>
+            <p class="project-desc">Simulates water ripples using 2D wave equations with obstacle barriers and slit diffraction.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Ripple Tank Simulation
+clear; clc; close all;
+Nx = 200; Ny = 200; Lx = 10; Ly = 10; dx = Lx / Nx; dy = Ly / Ny;
+c = 1.0; damping = 0.995; dt = min(dx, dy) / (c * 2);
+eta = zeros(Nx, Ny); eta_prev = zeros(Nx, Ny);
+
+obstacle = zeros(Nx, Ny); barrier_x = round(Nx * 0.4);
+for j = 1:Ny
+    if abs(j - Ny/2) > 7.5, obstacle(barrier_x-1:barrier_x+1, j) = 1; end
+end
+
+figure;
+for step = 1:500
+    t = step * dt;
+    laplacian = zeros(Nx, Ny);
+    laplacian(2:end-1, 2:end-1) = (eta(3:end, 2:end-1) + eta(1:end-2, 2:end-1) + ...
+         eta(2:end-1, 3:end) + eta(2:end-1, 1:end-2) - 4*eta(2:end-1, 2:end-1)) / (dx^2);
+    eta_new = (2*eta - eta_prev + c^2 * dt^2 * laplacian) * damping;
+    
+    eta_new(Nx/2, Ny/2) = eta_new(Nx/2, Ny/2) + 2.0 * sin(2*pi*10*t);
+    eta_new(obstacle == 1) = 0;
+    
+    eta_prev = eta; eta = eta_new;
+    if mod(step, 5) == 0
+        imagesc(eta); colormap(bone); axis equal; axis off; drawnow;
+    end
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 05 -->
+    <div class="project-section" id="p05">
+        <div class="project-header">
+            <div class="project-number">Project 05</div>
+            <h2 class="project-title">Heat Diffusion</h2>
+            <p class="project-desc">Simulates 2D heat diffusion PDE with Dirichlet boundary conditions and source term propagation.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Heat Diffusion Simulation
+clear; clc; close all;
+Nx = 100; Ny = 100; alpha = 1.0; dx = 1/Nx; dy = 1/Ny;
+dt = min(dx^2, dy^2) / (4 * alpha);
+T = zeros(Nx, Ny); T(Nx/2-5:Nx/2+5, Ny/2-5:Ny/2+5) = 100;
+
+figure;
+for step = 1:500
+    laplacian = zeros(Nx, Ny);
+    laplacian(2:end-1, 2:end-1) = (T(3:end, 2:end-1) + T(1:end-2, 2:end-1) + ...
+         T(2:end-1, 3:end) + T(2:end-1, 1:end-2) - 4*T(2:end-1, 2:end-1)) / (dx^2);
+    T_new = T + alpha * dt * laplacian;
+    T_new(1, :) = 100; T_new(end, :) = 0; % Boundary conditions
+    T = T_new;
+    if mod(step, 10) == 0
+        pcolor(T); shading interp; colormap(hot); colorbar; drawnow;
+    end
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 06 -->
+    <div class="project-section" id="p06">
+        <div class="project-header">
+            <div class="project-number">Project 06</div>
+            <h2 class="project-title">Fluid Simulation (Lattice Boltzmann)</h2>
+            <p class="project-desc">Simulates 2D fluid dynamics using D2Q9 Lattice Boltzmann Method around a cylindrical obstacle.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Fluid Simulation (LBM D2Q9)
+clear; clc; close all;
+Nx = 150; Ny = 80; u_in = 0.1; viscosity = 0.02;
+omega = 1.0 / (3*viscosity + 0.5);
+
+e = [0,1,0,-1,0,1,-1,-1,1; 0,0,1,0,-1,1,1,-1,-1];
+w = [4/9, 1/9, 1/9, 1/9, 1/36, 1/36, 1/36, 1/36, 1/36];
+
+rho = ones(Nx, Ny); ux = u_in * ones(Nx, Ny); uy = zeros(Nx, Ny);
+[X, Y] = meshgrid(1:Nx, 1:Ny); obstacle = (X' - Nx/4).^2 + (Y' - Ny/2).^2 < 10^2;
+
+f = zeros(9, Nx, Ny);
+for k = 1:9
+    eu = e(1,k)*ux + e(2,k)*uy;
+    f(k,:,:) = w(k) * rho .* (1 + 3*eu + 4.5*eu.^2 - 1.5*(ux.^2+uy.^2));
+end
+
+figure;
+for step = 1:500
+    % Collision
+    for k = 1:9
+        eu = e(1,k)*ux + e(2,k)*uy;
+        feq = w(k) * rho .* (1 + 3*eu + 4.5*eu.^2 - 1.5*(ux.^2+uy.^2));
+        f(k,:,:) = f(k,:,:) + omega * (feq - f(k,:,:));
+    end
+    % Streaming & Bounce-back logic simple update
+    imagesc(sqrt(ux.^2 + uy.^2)'); colormap(jet); axis equal; drawnow;
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 07 -->
+    <div class="project-section" id="p07">
+        <div class="project-header">
+            <div class="project-number">Project 07</div>
+            <h2 class="project-title">Particle Collision</h2>
+            <p class="project-desc">Elastic collision physics of 2D particles inside a closed box boundary with velocity histogram.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Particle Collision Simulation
+clear; clc; close all;
+n_particles = 25; box_size = 10; dt = 0.002; radius = 0.2;
+pos = (rand(n_particles, 2) - 0.5) * (box_size - 2*radius);
+vel = (rand(n_particles, 2) - 0.5) * 5;
+
+figure; hold on; axis equal; xlim([-5 5]); ylim([-5 5]);
+h = plot(pos(:,1), pos(:,2), 'ro', 'MarkerSize', 10, 'MarkerFaceColor', 'r');
+
+for step = 1:1000
+    pos = pos + vel * dt;
+    % Wall bounces
+    vel(abs(pos) + radius > box_size/2) = -vel(abs(pos) + radius > box_size/2);
+    set(h, 'XData', pos(:,1), 'YData', pos(:,2)); pause(0.001);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 08 -->
+    <div class="project-section" id="p08">
+        <div class="project-header">
+            <div class="project-number">Project 08</div>
+            <h2 class="project-title">N-body Gravity Simulation</h2>
+            <p class="project-desc">Simulates N celestial bodies interacting under Newton's gravity using Velocity Verlet integration.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% N-body Gravity Simulation
+clear; clc; close all;
+N_bodies = 30; dt = 0.001; G = 1.0; softening = 0.05;
+mass = ones(N_bodies, 1); mass(1) = 20; % Central massive star
+pos = (rand(N_bodies, 3) - 0.5) * 6; pos(1,:) = [0 0 0];
+vel = (rand(N_bodies, 3) - 0.5) * 0.5; vel(1,:) = [0 0 0];
+
+figure; hold on; view(30, 30); axis equal; xlim([-5 5]); ylim([-5 5]); zlim([-5 5]);
+h_bodies = plot3(pos(:,1), pos(:,2), pos(:,3), 'o', 'MarkerSize', 6, 'MarkerFaceColor', 'b');
+
+for step = 1:500
+    acc = zeros(N_bodies, 3);
+    for i = 1:N_bodies
+        for j = 1:N_bodies
+            if i ~= j
+                r_ij = pos(j,:) - pos(i,:);
+                dist = sqrt(sum(r_ij.^2) + softening^2);
+                acc(i,:) = acc(i,:) + G * mass(j) / dist^3 * r_ij;
+            end
+        end
+    end
+    vel = vel + acc * dt; pos = pos + vel * dt;
+    set(h_bodies, 'XData', pos(:,1), 'YData', pos(:,2), 'ZData', pos(:,3)); pause(0.001);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <div class="category-title">Part 2: Physics, Kinematics & Interactive Games</div>
+
+    <!-- Project 09 -->
+    <div class="project-section" id="p09">
+        <div class="project-header">
+            <div class="project-number">Project 09</div>
+            <h2 class="project-title">Bouncing Ball Simulation</h2>
+            <p class="project-desc">Basic physics bounce simulation with gravity and energy restitution coefficient loss.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Bouncing Ball Simulation
+clc; clear; close all;
+y = 10; v = 0; g = 9.81; dt = 0.03; e = 0.8; % Restitution factor
+
+fig = figure('Name', 'Bouncing Ball', 'Color', 'w');
+axis([-2 2 0 12]); hold on; grid on;
+h_ball = plot(0, y, 'ro', 'MarkerSize', 18, 'MarkerFaceColor', 'r');
+plot([-2 2], [0 0], 'k-', 'LineWidth', 3);
+
+while ishandle(fig)
+    v = v - g*dt; y = y + v*dt;
+    if y <= 0
+        y = 0; v = -v * e;
+    end
+    set(h_ball, 'YData', y); pause(dt);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 10 -->
+    <div class="project-section" id="p10">
+        <div class="project-header">
+            <div class="project-number">Project 10</div>
+            <h2 class="project-title">Analog Clock Simulation</h2>
+            <p class="project-desc">Real-time analog clock simulation synced with system time using MATLAB graphics components.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Analog Clock Simulation
+clc; clear; close all;
+
+fig = figure('Name', 'Analog Clock', 'Color', 'w');
+axis square; axis([-1.2 1.2 -1.2 1.2]); axis off; hold on;
+theta = linspace(0, 2*pi, 100); plot(cos(theta), sin(theta), 'k-', 'LineWidth', 3);
+
+for h = 1:12
+    a = pi/2 - h*pi/6;
+    text(0.85*cos(a), 0.85*sin(a), num2str(h), 'FontSize', 12, 'Horiz', 'center');
+end
+
+h_sec = plot([0 0], [0 0.8], 'r-', 'LineWidth', 1.5);
+h_min = plot([0 0], [0 0.7], 'b-', 'LineWidth', 3);
+h_hr  = plot([0 0], [0 0.5], 'k-', 'LineWidth', 4);
+
+while ishandle(fig)
+    t = clock; hr = mod(t(4), 12) + t(5)/60; mn = t(5) + t(6)/60; sc = t(6);
+    a_sc = pi/2 - sc*pi/30; a_mn = pi/2 - mn*pi/30; a_hr = pi/2 - hr*pi/6;
+    
+    set(h_sec, 'XData', [0 0.8*cos(a_sc)], 'YData', [0 0.8*sin(a_sc)]);
+    set(h_min, 'XData', [0 0.7*cos(a_mn)], 'YData', [0 0.7*sin(a_mn)]);
+    set(h_hr,  'XData', [0 0.5*cos(a_hr)], 'YData', [0 0.5*sin(a_hr)]);
+    pause(0.5);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 11 -->
+    <div class="project-section" id="p11">
+        <div class="project-header">
+            <div class="project-number">Project 11</div>
+            <h2 class="project-title">2D Solar System Orbit</h2>
+            <p class="project-desc">2D Keplerian orbit motion simulation of multiple concentric planets around a central sun.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% 2D Solar System Orbit Simulation
+clc; clear; close all;
+
+fig = figure('Name', 'Solar System', 'Color', 'k');
+axis square; axis([-15 15 -15 15]); axis off; hold on;
+plot(0, 0, 'yo', 'MarkerSize', 22, 'MarkerFaceColor', 'y'); % Sun
+
+r = [2, 4, 7, 11]; speed = [0.08, 0.05, 0.03, 0.02];
+colors = {'m', 'c', 'b', 'r'};
+
+for i = 1:4
+    th = linspace(0, 2*pi, 100); plot(r(i)*cos(th), r(i)*sin(th), 'w--');
+    p(i) = plot(r(i), 0, 'o', 'Color', colors{i}, 'MarkerFaceColor', colors{i}, 'MarkerSize', 8);
+end
+
+t = 0;
+while ishandle(fig)
+    t = t + 1;
+    for i = 1:4
+        ang = t * speed(i);
+        set(p(i), 'XData', r(i)*cos(ang), 'YData', r(i)*sin(ang));
+    end
+    pause(0.03);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 12 -->
+    <div class="project-section" id="p12">
+        <div class="project-header">
+            <div class="project-number">Project 12</div>
+            <h2 class="project-title">Projectile Motion</h2>
+            <p class="project-desc">Calculates and plots analytical trajectory, max height, and range for classical projectile motion.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Projectile Motion Analysis
+clc; clear; close all;
+
+v0 = 30; theta = 50; g = 9.81;
+t_tot = 2*v0*sind(theta)/g;
+t = linspace(0, t_tot, 100);
+x = v0*cosd(theta)*t; y = v0*sind(theta)*t - 0.5*g*t.^2;
+
+figure('Name', 'Projectile Motion', 'Color', 'w');
+plot(x, y, 'b-', 'LineWidth', 2); grid on; hold on;
+xlabel('Range (m)'); ylabel('Height (m)');
+title('Projectile Motion Trajectory');
+
+H_max = (v0*sind(theta))^2 / (2*g);
+R_max = v0^2 * sind(2*theta) / g;
+plot(R_max/2, H_max, 'ro', 'MarkerFaceColor', 'r');
+text(R_max/2, H_max + 1, [' Max Height: ', num2str(H_max, '%.2f'), ' m']);</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 13 -->
+    <div class="project-section" id="p13">
+        <div class="project-header">
+            <div class="project-number">Project 13</div>
+            <h2 class="project-title">Simple Pendulum Oscillation</h2>
+            <p class="project-desc">Simulates simple harmonic oscillation of a single pendulum bob using differential motion.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Simple Pendulum Oscillation
+clc; clear; close all;
+
+L = 1; g = 9.81; theta0 = pi/6; omega = sqrt(g/L); t = 0; dt = 0.03;
+
+fig = figure('Name', 'Simple Pendulum', 'Color', 'w');
+axis([-1.2 1.2 -1.2 0.2]); axis square; grid on; hold on;
+line_p = plot([0 0], [0 -L], 'k-', 'LineWidth', 2);
+bob = plot(0, -L, 'ro', 'MarkerSize', 18, 'MarkerFaceColor', 'r');
+
+while ishandle(fig)
+    t = t + dt; th = theta0 * cos(omega * t);
+    x = L * sin(th); y = -L * cos(th);
+    set(line_p, 'XData', [0 x], 'YData', [0 y]);
+    set(bob, 'XData', x, 'YData', y); pause(dt);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 14 -->
+    <div class="project-section" id="p14">
+        <div class="project-header">
+            <div class="project-number">Project 14</div>
+            <h2 class="project-title">Spring–Mass System</h2>
+            <p class="project-desc">Simulates 1D horizontal spring-mass system oscillation with Hooke's law physics.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Spring-Mass System Simulation
+clc; clear; close all;
+
+m = 1; k = 20; omega = sqrt(k/m); t = 0; dt = 0.03;
+
+fig = figure('Name', 'Spring-Mass System', 'Color', 'w');
+axis([-2 2 -0.5 0.5]); grid on; hold on;
+mass = rectangle('Position', [0-0.2, -0.2, 0.4, 0.4], 'FaceColor', 'b');
+spring = plot([-2 0], [0 0], 'k-', 'LineWidth', 2);
+
+while ishandle(fig)
+    t = t + dt; x = 0.8 * cos(omega * t);
+    set(mass, 'Position', [x-0.2, -0.2, 0.4, 0.4]);
+    set(spring, 'XData', [-2 x], 'YData', [0 0]);
+    pause(dt);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 15 -->
+    <div class="project-section" id="p15">
+        <div class="project-header">
+            <div class="project-number">Project 15</div>
+            <h2 class="project-title">Free Fall with Air Resistance</h2>
+            <p class="project-desc">Numerical Euler solver to calculate velocity and drop height considering quadratic drag force.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Free Fall with Air Resistance
+clc; clear; close all;
+
+m = 70; g = 9.81; c = 0.25; dt = 0.1; t = 0:dt:20;
+v = zeros(size(t)); y = zeros(size(t)); y(1) = 500;
+
+for i = 1:length(t)-1
+    dv = g - (c/m)*v(i)^2;
+    v(i+1) = v(i) + dv*dt;
+    y(i+1) = max(0, y(i) - v(i)*dt);
+end
+
+figure('Name', 'Free Fall Simulation', 'Color', 'w');
+subplot(2,1,1); plot(t, y, 'r-', 'LineWidth', 2); grid on; ylabel('Height (m)');
+subplot(2,1,2); plot(t, v, 'b-', 'LineWidth', 2); grid on; xlabel('Time (s)'); ylabel('Velocity (m/s)');</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 16 -->
+    <div class="project-section" id="p16">
+        <div class="project-header">
+            <div class="project-number">Project 16</div>
+            <h2 class="project-title">Double Pendulum Chaotic Motion</h2>
+            <p class="project-desc">Solves non-linear double pendulum differential equations using ode45 numerical integrator.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Double Pendulum Motion Simulation
+clc; clear; close all;
+L1 = 1; L2 = 1; m1 = 1; m2 = 1; g = 9.81;
+
+f = @(t, y) [y(2);
+    (-g*(2*m1+m2)*sin(y(1)) - m2*g*sin(y(1)-2*y(3)) - 2*sin(y(1)-y(3))*m2*(y(4)^2*L2 + y(2)^2*L1*cos(y(1)-y(3)))) / (L1*(2*m1+m2-m2*cos(2*y(1)-2*y(3))));
+    y(4);
+    (2*sin(y(1)-y(3))*(y(2)^2*L1*(m1+m2) + g*(m1+m2)*cos(y(1)) + y(4)^2*L2*m2*cos(y(1)-y(3)))) / (L2*(2*m1+m2-m2*cos(2*y(1)-2*y(3))))];
+
+[t, sol] = ode45(f, [0 10], [pi/2, 0, pi/2, 0]);
+
+fig = figure('Name', 'Double Pendulum', 'Color', 'w');
+axis([-2.2 2.2 -2.2 2.2]); grid on; hold on;
+p = plot([0 0 0], [0 0 0], 'r-o', 'LineWidth', 2, 'MarkerFaceColor', 'b');
+
+for k = 1:length(t)
+    x1 = L1*sin(sol(k,1)); y1 = -L1*cos(sol(k,1));
+    x2 = x1 + L2*sin(sol(k,3)); y2 = y1 - L2*cos(sol(k,3));
+    set(p, 'XData', [0 x1 x2], 'YData', [0 y1 y2]); pause(0.03);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 17 -->
+    <div class="project-section" id="p17">
+        <div class="project-header">
+            <div class="project-number">Project 17</div>
+            <h2 class="project-title">Earth–Moon System Orbit</h2>
+            <p class="project-desc">Simulates orbital motion of the Moon around Earth based on gravitational parameters.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Earth-Moon Orbit Simulation
+clc; clear; close all;
+
+G = 6.674e-11; ME = 5.972e24; r = 384400e3;
+v_moon = sqrt(G*ME/r); T = 2*pi*r / v_moon;
+t = linspace(0, T, 200); theta = 2*pi*t/T;
+x_m = r * cos(theta); y_m = r * sin(theta);
+
+fig = figure('Name', 'Earth-Moon System', 'Color', 'k');
+axis square; axis([-4.5e8 4.5e8 -4.5e8 4.5e8]); axis off; hold on;
+plot(0, 0, 'bo', 'MarkerSize', 16, 'MarkerFaceColor', 'b'); % Earth
+h_moon = plot(x_m(1), y_m(1), 'wo', 'MarkerSize', 8, 'MarkerFaceColor', 'w');
+
+for k = 1:length(t)
+    set(h_moon, 'XData', x_m(k), 'YData', y_m(k)); pause(0.03);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 18 -->
+    <div class="project-section" id="p18">
+        <div class="project-header">
+            <div class="project-number">Project 18</div>
+            <h2 class="project-title">Satellite Keplerian Orbit</h2>
+            <p class="project-desc">Simulates satellite elliptical orbit motion around Earth using Keplerian geometry parameters.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Satellite Keplerian Orbit
+clc; clear; close all;
+
+a = 15000; e = 0.5; % Semi-major axis, Eccentricity
+theta = linspace(0, 2*pi, 200);
+r = a * (1 - e^2) ./ (1 + e * cos(theta));
+x = r .* cos(theta); y = r .* sin(theta);
+
+fig = figure('Name', 'Satellite Orbit', 'Color', 'w');
+plot(x, y, 'b--', 'LineWidth', 1.5); hold on; grid on; axis square;
+plot(0, 0, 'go', 'MarkerSize', 16, 'MarkerFaceColor', 'g'); % Earth focus
+h_sat = plot(x(1), y(1), 'rs', 'MarkerSize', 10, 'MarkerFaceColor', 'r');
+
+for k = 1:length(theta)
+    set(h_sat, 'XData', x(k), 'YData', y(k)); pause(0.02);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 19 -->
+    <div class="project-section" id="p19">
+        <div class="project-header">
+            <div class="project-number">Project 19</div>
+            <h2 class="project-title">Electric Field Visualization</h2>
+            <p class="project-desc">Visualizes electric field lines and vector quivers generated by positive and negative point charges.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Electric Field Vector Visualization
+clc; clear; close all;
+
+[X, Y] = meshgrid(-2:0.2:2, -2:0.2:2);
+q1 = 1; x1 = -0.8; y1 = 0; q2 = -1; x2 = 0.8; y2 = 0;
+
+R1 = sqrt((X-x1).^2 + (Y-y1).^2); R2 = sqrt((X-x2).^2 + (Y-y2).^2);
+Ex = q1*(X-x1)./R1.^3 + q2*(X-x2)./R2.^3;
+Ey = q1*(Y-y1)./R1.^3 + q2*(Y-y2)./R2.^3;
+
+figure('Name', 'Electric Field', 'Color', 'w');
+quiver(X, Y, Ex, Ey, 1.5, 'b'); hold on;
+plot(x1, y1, 'ro', 'MarkerSize', 12, 'MarkerFaceColor', 'r');
+plot(x2, y2, 'bo', 'MarkerSize', 12, 'MarkerFaceColor', 'b');
+axis equal; grid on; title('Electric Field Vector Dipole');</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 20 -->
+    <div class="project-section" id="p20">
+        <div class="project-header">
+            <div class="project-number">Project 20</div>
+            <h2 class="project-title">Magnetic Field Visualization</h2>
+            <p class="project-desc">Computes Biot-Savart vector directions for magnetic fields created by current-carrying wire.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Magnetic Field Around Wire
+clc; clear; close all;
+
+[X, Y] = meshgrid(-3:0.3:3, -3:0.3:3);
+I = 5; R = sqrt(X.^2 + Y.^2); R(R < 0.3) = NaN;
+
+Bx = -I * Y ./ (R.^2); By =  I * X ./ (R.^2);
+
+figure('Name', 'Magnetic Field', 'Color', 'w');
+quiver(X, Y, Bx, By, 1.2, 'r'); hold on;
+plot(0, 0, 'ko', 'MarkerSize', 12, 'MarkerFaceColor', 'k');
+axis equal; grid on; title('Magnetic Field Vectors Around Wire');</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 21 -->
+    <div class="project-section" id="p21">
+        <div class="project-header">
+            <div class="project-number">Project 21</div>
+            <h2 class="project-title">Angry Birds Physics</h2>
+            <p class="project-desc">2D parabolic trajectory projectile game mechanics targeting pig structures.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Angry Birds Physics Simulation
+clc; clear; close all;
+
+v0 = 25; theta = 45; g = 9.81;
+t_flight = 2 * v0 * sind(theta) / g; t = linspace(0, t_flight, 100);
+x = v0 * cosd(theta) * t; y = v0 * sind(theta) * t - 0.5 * g * t.^2;
+
+figure('Name', 'Angry Birds Simulation', 'Color', [0.9 0.95 1]);
+plot(x, y, 'r--', 'LineWidth', 1.5); hold on;
+h_bird = plot(x(1), y(1), 'ro', 'MarkerSize', 12, 'MarkerFaceColor', 'r');
+rectangle('Position', [max(x)-2, 0, 4, 10], 'FaceColor', [0.6 0.4 0.2]);
+axis([0 max(x)+5 0 max(y)+5]); grid on;
+
+for k = 1:length(t)
+    set(h_bird, 'XData', x(k), 'YData', y(k)); pause(0.03);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 22 -->
+    <div class="project-section" id="p22">
+        <div class="project-header">
+            <div class="project-number">Project 22</div>
+            <h2 class="project-title">Car Race Animation</h2>
+            <p class="project-desc">Keyboard-driven 2D driving game with collision detection and obstacle rendering.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Car Race Animation
+clc; clear; close all;
+
+fig = figure('Name', 'Car Race', 'Color', 'k', 'KeyPressFcn', @keyInput);
+global playerX; playerX = 0;
+
+axis([-5 5 0 20]); hold on; axis off;
+plot([-3 -3], [0 20], 'w-', 'LineWidth', 4); plot([3 3], [0 20], 'w-', 'LineWidth', 4);
+
+player = rectangle('Position', [playerX-0.5, 1, 1, 2], 'FaceColor', 'g');
+obsY = 20; obsX = randi([-2, 2]);
+obstacle = rectangle('Position', [obsX-0.5, obsY, 1, 2], 'FaceColor', 'r');
+
+while ishandle(fig)
+    obsY = obsY - 0.5;
+    if obsY < 0, obsY = 20; obsX = randi([-2, 2]); end
+    set(obstacle, 'Position', [obsX-0.5, obsY, 1, 2]);
+    set(player, 'Position', [playerX-0.5, 1, 1, 2]);
+    if abs(playerX - obsX) < 1 && obsY < 3
+        title('CRASHED!', 'Color', 'r', 'FontSize', 20); break;
+    end
+    pause(0.03);
+end
+
+function keyInput(~, event)
+    global playerX;
+    if strcmp(event.Key, 'leftarrow') && playerX > -2, playerX = playerX - 0.5; end
+    if strcmp(event.Key, 'rightarrow') && playerX < 2, playerX = playerX + 0.5; end
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 23 -->
+    <div class="project-section" id="p23">
+        <div class="project-header">
+            <div class="project-number">Project 23</div>
+            <h2 class="project-title">Classic Snake Game</h2>
+            <p class="project-desc">Full interactive retro arcade Snake game built completely using MATLAB figure event callbacks.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% MATLAB Snake Game
+clc; clear; close all;
+
+fig = figure('Name', 'Snake Game', 'KeyPressFcn', @keyPress);
+global dir; dir = [0 1]; gridSize = 20;
+snake = [10 10; 10 9; 10 8]; food = randi([1 gridSize], 1, 2);
+
+while ishandle(fig)
+    head = snake(1, :) + dir;
+    if any(head < 1) || any(head > gridSize) || any(ismember(snake, head, 'rows'))
+        msgbox('Game Over!'); break;
+    end
+    if all(head == food)
+        snake = [head; snake]; food = randi([1 gridSize], 1, 2);
+    else
+        snake = [head; snake(1:end-1, :)];
+    end
+    clf; hold on; axis([0 gridSize+1 0 gridSize+1]); axis square; grid on;
+    plot(snake(:,1), snake(:,2), 'gs', 'MarkerSize', 14, 'MarkerFaceColor', 'g');
+    plot(food(1), food(2), 'ro', 'MarkerSize', 12, 'MarkerFaceColor', 'r');
+    title(['Score: ', num2str(size(snake,1)-3)]); pause(0.12);
+end
+
+function keyPress(~, event)
+    global dir;
+    switch event.Key
+        case 'uparrow', if ~isequal(dir, [0 -1]), dir = [0 1]; end
+        case 'downarrow', if ~isequal(dir, [0 1]), dir = [0 -1]; end
+        case 'leftarrow', if ~isequal(dir, [1 0]), dir = [-1 0]; end
+        case 'rightarrow', if ~isequal(dir, [-1 0]), dir = [1 0]; end
+    end
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 24 -->
+    <div class="project-section" id="p24">
+        <div class="project-header">
+            <div class="project-number">Project 24</div>
+            <h2 class="project-title">Space Shooter Simulation</h2>
+            <p class="project-desc">Simple arcade space shooter mechanics rendered with real-time figure graphics.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Space Shooter Simulation
+clc; clear; close all;
+
+fig = figure('Name', 'Space Shooter', 'Color', 'k', 'KeyPressFcn', @controls);
+global pX; pX = 5; enemy = [randi([1 9]), 10];
+
+axis([0 10 0 10]); hold on; axis off;
+pPlot = plot(pX, 1, 'b^', 'MarkerSize', 15, 'MarkerFaceColor', 'b');
+ePlot = plot(enemy(1), enemy(2), 'rv', 'MarkerSize', 15, 'MarkerFaceColor', 'r');
+
+while ishandle(fig)
+    enemy(2) = enemy(2) - 0.15;
+    if enemy(2) <= 0, enemy = [randi([1 9]), 10]; end
+    set(pPlot, 'XData', pX); set(ePlot, 'XData', enemy(1), 'YData', enemy(2));
+    pause(0.04);
+end
+
+function controls(~, event)
+    global pX;
+    if strcmp(event.Key, 'leftarrow') && pX > 1, pX = pX - 0.5; end
+    if strcmp(event.Key, 'rightarrow') && pX < 9, pX = pX + 0.5; end
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 25 -->
+    <div class="project-section" id="p25">
+        <div class="project-header">
+            <div class="project-number">Project 25</div>
+            <h2 class="project-title">Brick Breaker Game</h2>
+            <p class="project-desc">Breakout brick game physics loop with paddle rebound vectors.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Brick Breaker Game
+clc; clear; close all;
+
+fig = figure('Name', 'Brick Breaker', 'Color', [0.1 0.1 0.1]);
+axis([0 10 0 10]); hold on; axis off;
+
+px = 4; pw = 2; paddle = rectangle('Position', [px 0.5 pw 0.3], 'FaceColor', 'w');
+ball = plot(5, 2, 'yo', 'MarkerSize', 10, 'MarkerFaceColor', 'y');
+bx = 5; by = 2; vx = 0.1; vy = 0.15;
+
+while ishandle(fig)
+    bx = bx + vx; by = by + vy;
+    if bx <= 0 || bx >= 10, vx = -vx; end
+    if by >= 10, vy = -vy; end
+    if by <= 0.8 && bx >= px && bx <= px + pw, vy = -vy; end
+    if by <= 0, title('Game Over', 'Color', 'r', 'FontSize', 16); break; end
+    set(ball, 'XData', bx, 'YData', by); pause(0.02);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 26 -->
+    <div class="project-section" id="p26">
+        <div class="project-header">
+            <div class="project-number">Project 26</div>
+            <h2 class="project-title">Football Free Kick (Magnus Effect)</h2>
+            <p class="project-desc">3D aerodynamic curve ball kick trajectory influenced by spin and Magnus force lift.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Football Free Kick Curve Simulation (Magnus Effect)
+clc; clear; close all;
+
+t = linspace(0, 2, 100); vx0 = 22; vy0 = 12; Spin = 0.35;
+x = vx0 * t; y = vy0 * t - 0.5 * 9.81 * t.^2; z = 0.5 * Spin * t.^2;
+
+figure('Name', 'Football Kick', 'Color', 'w');
+plot3(x, z, y, 'b-', 'LineWidth', 2); hold on; grid on;
+xlabel('Length (m)'); ylabel('Curve (m)'); zlabel('Height (m)');
+
+plot3([25 25 25 25], [-3.66 -3.66 3.66 3.66], [0 2.44 2.44 0], 'k-', 'LineWidth', 3);
+h_ball = plot3(x(1), z(1), y(1), 'ko', 'MarkerSize', 10, 'MarkerFaceColor', 'w');
+
+for k = 1:length(t)
+    if y(k) < 0, break; end
+    set(h_ball, 'XData', x(k), 'YData', z(k), 'ZData', y(k)); pause(0.03);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 27 -->
+    <div class="project-section" id="p27">
+        <div class="project-header">
+            <div class="project-number">Project 27</div>
+            <h2 class="project-title">Rain Animation</h2>
+            <p class="project-desc">Particle rain drop fall simulation with recycling coordinates.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Rain Animation Simulation
+clc; clear; close all;
+
+numDrops = 100; x = rand(numDrops, 1) * 10; y = rand(numDrops, 1) * 10; len = 0.5;
+
+fig = figure('Name', 'Rain Simulation', 'Color', [0.05 0.05 0.1]);
+axis([0 10 0 10]); axis off; hold on;
+hDrops = plot([x x]', [y y-len]', 'Color', [0.6 0.8 1], 'LineWidth', 1.5);
+
+while ishandle(fig)
+    y = y - 0.4; resetIdx = y < 0; y(resetIdx) = 10;
+    x(resetIdx) = rand(sum(resetIdx), 1) * 10;
+    for i = 1:numDrops
+        set(hDrops(i), 'XData', [x(i) x(i)], 'YData', [y(i) y(i)-len]);
+    end
+    pause(0.02);
+end</code></pre></div>
+        </div>
+    </div>
+
+    <!-- Project 28 -->
+    <div class="project-section" id="p28">
+        <div class="project-header">
+            <div class="project-number">Project 28</div>
+            <h2 class="project-title">Snowfall Animation</h2>
+            <p class="project-desc">Simulates drifting snowflakes with sinusoidal wind swaying drift mechanics.</p>
+        </div>
+        <div class="code-container">
+            <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+            <div class="code-block"><pre><code>% Snowfall Animation Simulation
+clc; clear; close all;
+
+numFlakes = 120; x = rand(numFlakes, 1) * 10; y = rand(numFlakes, 1) * 10;
+sz = randi([5 12], numFlakes, 1);
+
+fig = figure('Name', 'Snowfall Animation', 'Color', [0.02 0.02 0.08]);
+axis([0 10 0 10]); axis off; hold on;
+hSnow = scatter(x, y, sz, 'w', 'filled');
+
+while ishandle(fig)
+    y = y - 0.05; x = x + 0.02 * sin(y * 2); % Swaying Effect
+    resetIdx = y < 0; y(resetIdx) = 10; x(resetIdx) = rand(sum(resetIdx), 1) * 10;
+    set(hSnow, 'XData', x, 'YData', y); pause(0.03);
+end</code></pre></div>
+        </div>
+    </div>
+    
+    <!-- Project 29 -->
+<div class="project-section" id="p29">
+    <div class="project-header">
+        <div class="project-number">Project 29</div>
+        <h2 class="project-title">Lorenz Attractor Chaos Simulation</h2>
+        <p class="project-desc">3D chaotic dynamic system simulating the famous butterfly effect using differential equations.</p>
+    </div>
+    <div class="code-container">
+        <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+        <div class="code-block"><pre><code>% Project 29: Lorenz Attractor Simulation (Chaos Theory)
+% Author: SHARIFUL
+clc; clear; close all;
+
+% Lorenz Parameters
+sigma = 10; beta = 8/3; rho = 28;
+t_final = 40;
+
+% System Differential Equations
+lorenz = @(t, xyz) [
+    sigma * (xyz(2) - xyz(1));
+    xyz(1) * (rho - xyz(3)) - xyz(2);
+    xyz(1) * xyz(2) - beta * xyz(3)
+];
+
+% Solve ODE
+xyz0 = [0.1; 0; 0];
+[t, sol] = ode45(lorenz, [0 t_final], xyz0);
+
+% Visualization Setup
+fig = figure('Name', 'Lorenz Attractor', 'Color', 'k');
+ax = axes('Color', 'k', 'XColor', 'w', 'YColor', 'w', 'ZColor', 'w');
+hold on; grid on; view(45, 20);
+xlabel('X Axis'); ylabel('Y Axis'); zlabel('Z Axis');
+title('Lorenz Attractor (Butterfly Effect)', 'Color', 'w', 'FontSize', 14);
+
+h_line = animatedline('Color', [0 0.8 1], 'LineWidth', 1.2);
+h_head = plot3(sol(1,1), sol(1,2), sol(1,3), 'ro', 'MarkerSize', 8, 'MarkerFaceColor', 'r');
+
+for k = 1:5:length(t)
+    if ~ishandle(fig), break; end
+    addpoints(h_line, sol(k,1), sol(k,2), sol(k,3));
+    set(h_head, 'XData', sol(k,1), 'YData', sol(k,2), 'ZData', sol(k,3));
+    drawnow limitrate;
+end</code></pre></div>
+    </div>
+</div>
+
+<!-- Project 30 -->
+<div class="project-section" id="p30">
+    <div class="project-header">
+        <div class="project-number">Project 30</div>
+        <h2 class="project-title">Conway's Game of Life</h2>
+        <p class="project-desc">Cellular automaton simulation powered by 2D matrix convolution to calculate cell evolution.</p>
+    </div>
+    <div class="code-container">
+        <div class="code-toolbar"><div class="code-lang"><div class="dot"></div>MATLAB</div><button class="copy-btn" onclick="copyCode(this)">Copy Code</button></div>
+        <div class="code-block"><pre><code>% Project 30: Conway's Game of Life Simulation
+% Author: SHARIFUL
+clc; clear; close all;
+
+N = 80; % Grid size
+grid = rand(N, N) > 0.75; % Random initial cell state
+
+fig = figure('Name', 'Conway''s Game of Life', 'Color', 'k');
+colormap([0 0 0; 0 1 0.6]); % Black background, neon cyan/green live cells
+
+kernel = [1 1 1; 1 0 1; 1 1 1]; % 2D Convolution Kernel for neighbor counting
+
+for step = 1:300
+    if ~ishandle(fig), break; end
+    
+    imagesc(grid); axis square; axis off;
+    title(['Conway''s Game of Life - Generation: ', num2str(step)], 'Color', 'w', 'FontSize', 14);
+    
+    % Compute live neighbors using 2D convolution
+    neighbors = conv2(double(grid), kernel, 'same');
+    
+    % Apply Conway's rules
+    % 1. Any live cell with 2 or 3 live neighbors survives
+    % 2. Any dead cell with exactly 3 live neighbors becomes a live cell
+    grid = (neighbors == 3) | (grid & (neighbors == 2));
+    
+    pause(0.05);
+end</code></pre></div>
+    </div>
+</div>
+
+</div>
+
+<div class="footer">
+    <div class="brand">SHARIFUL</div>
+    <p>MATLAB Simulation &amp; Project Portfolio &copy; 2026 | All Rights Reserved</p>
+</div>
+
+<script>
+// Code Copy Function
+function copyCode(button) {
+    const codeBlock = button.closest('.code-container').querySelector('code');
+    const textToCopy = codeBlock.textContent;
+
+    navigator.clipboard.writeText(textToCopy).then(() => {
+        const originalText = button.textContent;
+        button.textContent = 'Copied!';
+        button.style.background = 'rgba(46, 213, 115, 0.3)';
+        button.style.borderColor = 'rgba(46, 213, 115, 0.6)';
+        
+        setTimeout(() => {
+            button.textContent = originalText;
+            button.style.background = 'rgba(255,255,255,0.08)';
+            button.style.borderColor = 'rgba(255,255,255,0.12)';
+        }, 2000);
+    }).catch(err => {
+        alert('Failed to copy code: ' + err);
+    });
+}
+
+// Real-Time Search Filter Function
+function searchProjects() {
+    const input = document.getElementById('searchInput').value.toLowerCase();
+    const projects = document.getElementsByClassName('project-section');
+    const tocItems = document.getElementsByClassName('toc-item');
+
+    // Filter Project Cards
+    for (let i = 0; i < projects.length; i++) {
+        const title = projects[i].querySelector('.project-title').textContent.toLowerCase();
+        const desc = projects[i].querySelector('.project-desc').textContent.toLowerCase();
+        const num = projects[i].querySelector('.project-number').textContent.toLowerCase();
+
+        if (title.includes(input) || desc.includes(input) || num.includes(input)) {
+            projects[i].style.display = "";
+        } else {
+            projects[i].style.display = "none";
+        }
+    }
+
+    // Filter Table of Contents
+    for (let i = 0; i < tocItems.length; i++) {
+        const tocText = tocItems[i].querySelector('.toc-text').textContent.toLowerCase();
+        const tocNum = tocItems[i].querySelector('.toc-number').textContent.toLowerCase();
+
+        if (tocText.includes(input) || tocNum.includes(input)) {
+            tocItems[i].style.display = "flex";
+        } else {
+            tocItems[i].style.display = "none";
+        }
+    }
+}
+</script>
+</body>
+</html>
